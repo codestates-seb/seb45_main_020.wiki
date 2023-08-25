@@ -12,3 +12,8 @@ API 명세서 링크 : https://atlantic-devourer-d9a.notion.site/1caa31f157144dd
 ## 개발 우선순위
 
 개발 우선순위 문서 링크 : https://atlantic-devourer-d9a.notion.site/5b9a14c828244e9997f9ed38cc516389?v=704e637f2d8b4a5e8fed8b530e67acf9&pvs=4
+
+## 화면 정의서
+
+화면 정의서 링크 https://www.notion.so/codestates/b260af4f76ff4529afeee988fc5faf09
+
