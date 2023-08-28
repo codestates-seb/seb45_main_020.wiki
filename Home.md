@@ -17,3 +17,6 @@ API 명세서 링크 : https://atlantic-devourer-d9a.notion.site/1caa31f157144dd
 
 화면 정의서 링크 https://www.notion.so/codestates/b260af4f76ff4529afeee988fc5faf09
 
+## Figma
+
+Figma 링크 : https://www.figma.com/file/LMc2q3WzqItb5MAnX0rbRr/main-project?type=design&node-id=0-1&mode=design&t=V7O3WDm4ceRP3IPU-0
